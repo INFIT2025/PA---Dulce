@@ -86,7 +86,7 @@
             <div class="bg-gray-900/60 border border-gray-800 p-4 rounded-xl mb-4">
                 <p class="text-[10px] text-gray-500 uppercase tracking-widest mb-1">TIPO DE PLAN:</p>
                 <p class="text-sm font-bold text-orange-400 italic flex items-center justify-center gap-2">
-                    <i class="fas fa-dumbbell"></i> Plan Activo / Deportista
+                    <i class="fas fa-dumbbell"></i> Plan Activo / Deportista - México
                 </p>
             </div>
 
@@ -105,6 +105,12 @@
                     Desbloquear Mi Plan
                 </button>
                 <p id="error-msg" class="text-red-500 text-xs mt-4 hidden bg-red-500/10 p-2 rounded"><i class="fas fa-exclamation-triangle"></i> Número incorrecto o dispositivo bloqueado.</p>
+            </div>
+            
+            <!-- LOADER PARA VERIFICACIÓN DE DISPOSITIVO -->
+            <div id="login-loader" class="hidden flex-col items-center justify-center py-8">
+                <div class="spinner mb-4"></div>
+                <p class="text-gray-400 text-sm">Verificando dispositivo...</p>
             </div>
         </div>
     </div>
@@ -132,7 +138,7 @@
                     
                     <div class="inline-flex items-center gap-2 bg-orange-500/10 border border-orange-500/30 px-3 py-1 rounded-full mb-4">
                         <i class="fas fa-dumbbell text-orange-400 text-xs"></i>
-                        <span class="text-orange-400 text-xs">Plan Activo / Deportista</span>
+                        <span class="text-orange-400 text-xs">Plan Activo / Deportista - México</span>
                     </div>
                     
                     <p class="text-gray-400 text-sm leading-relaxed">
@@ -228,7 +234,7 @@
 
             <!-- RESUMEN DEL NIVEL -->
             <div class="glass-panel rounded-xl p-4 mb-6">
-                <h3 class="text-gold font-bold text-xs uppercase tracking-widest mb-3 text-center">📊 Tu Logro Este Etapa</h3>
+                <h3 class="text-gold font-bold text-xs uppercase tracking-widest mb-3 text-center">📊 Tu Logro Esta Etapa</h3>
                 <div class="grid grid-cols-3 gap-3 text-center">
                     <div class="bg-black/40 rounded-lg p-3">
                         <p class="text-xl font-bold text-white">1</p>
@@ -341,7 +347,7 @@
                 <div class="mt-3 pt-3 border-t border-gold/20 flex items-center justify-between">
                     <div class="flex items-center gap-2">
                         <i class="fas fa-dumbbell text-orange-400 text-xs"></i>
-                        <span class="text-[10px] text-gray-400">Plan Activo / Deportista</span>
+                        <span class="text-[10px] text-gray-400">Plan Activo / Deportista - México</span>
                     </div>
                     <div class="flex items-center gap-1">
                         <span class="text-[10px] text-gray-500">Progreso:</span>
@@ -606,14 +612,14 @@
         <!-- NOTA: ESTILO DE PLAN -->
         <section class="px-5 mb-4">
             
-            <div class="bg-green-500/10 border border-green-500/30 rounded-xl p-4">
+            <div class="bg-orange-500/10 border border-orange-500/30 rounded-xl p-4">
                 <div class="flex items-start gap-3">
-                    <div class="w-10 h-10 rounded-full bg-green-500/20 flex items-center justify-center flex-shrink-0">
-                        <i class="fas fa-leaf text-green-400"></i>
+                    <div class="w-10 h-10 rounded-full bg-orange-500/20 flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-dumbbell text-orange-400"></i>
                     </div>
                     <div>
-                        <h4 class="font-bold text-green-400 text-sm mb-1">🌱 Alimentación 100% Natural</h4>
-                        <p class="text-xs text-gray-300 leading-relaxed">Este plan NO incluye proteína en polvo ni suplementos. Todas las comidas son preparadas con ingredientes reales y naturales.</p>
+                        <h4 class="font-bold text-orange-400 text-sm mb-1">🏋️ Plan Activo / Deportista - México</h4>
+                        <p class="text-xs text-gray-300 leading-relaxed">Este plan incluye <strong class="text-white">+20% de proteína</strong> para recuperación muscular. NO incluye suplementos, solo <strong class="text-white">alimentos naturales</strong> de supermercados mexicanos.</p>
                     </div>
                 </div>
             </div>
@@ -660,11 +666,11 @@
                 </div>
             </div>
             
-            <div class="glass p-4 rounded-xl border border-gray-800 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-sun"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">DESAYUNO</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Huevos rancheros con frijoles y tortillas. Ingredientes: 4 claras de huevo + 1 yema (aprox. 140g) revueltas con 1/2 taza de salsa ranchera casera (jitomate, cebolla, chile), cocinados con 1 cucharada de aceite vegetal (15ml). Acompañar con 2 tortillas de maíz (aprox. 60g), 1/2 taza de frijoles de la olla (aprox. 75g) y 1 taza de papaya picada (aprox. 160g).</p></div>
-            <div class="glass p-4 rounded-xl border border-gray-800 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-apple-alt"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">SNACK AM</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Licuado energético con fruta y queso cottage. Ingredientes: 1 taza de leche descremada (240ml), 1 plátano mediano (aprox. 120g), 1/4 taza de avena (aprox. 20g) y 150g de queso cottage bajo en grasa.</p></div>
-            <div class="glass p-4 rounded-xl border border-gold/30 bg-gold/5 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-utensils"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">COMIDA</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Pollo en salsa verde con arroz y verduras al vapor. Ingredientes: 150g de pechuga de pollo cocida y deshebrada, bañada en salsa verde casera. Acompañar con 1 taza de arroz blanco cocido (aprox. 150g), 1/2 taza de frijoles de la olla (aprox. 75g) y 1.5 tazas de verdura al vapor (ejotes, zanahoria, chayote) cocinada con 1 cucharada de aceite de oliva (15ml).</p></div>
-            <div class="glass p-4 rounded-xl border border-gray-800 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-coffee"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">SNACK PM</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Atún con tostadas, pepino y fruta. Ingredientes: 1 lata de atún en agua (escurrido, aprox. 100g) servido sobre 2 tostadas horneadas de maíz (aprox. 30g). Acompañar con 1 taza de pepino y jícama picados (aprox. 150g) con limón y 1 plátano mediano (aprox. 120g). Añadir 1/4 de aguacate mediano (aprox. 40g).</p></div>
-            <div class="glass p-4 rounded-xl border border-gray-800 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-moon"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">CENA</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Nopales con huevo y queso panela. Ingredientes: 3 claras de huevo + 1 yema (aprox. 100g) revueltas con 120g de nopales cocidos y 80g de queso panela en cubos, cocinado con 1 cucharadita de aceite vegetal (5ml). Acompañar con 1/2 taza de frijoles de la olla (aprox. 75g) y 1/2 taza de salsa roja casera (jitomate, cebolla, chile).</p></div>
+            <div class="glass p-4 rounded-xl border border-gray-800 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-sun"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">DESAYUNO</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Huevos con Pollo Deshebrado y Frijoles. Ingredientes con medidas: 100g de pechuga de pollo deshebrada, 3 claras de huevo + 1 yema (aprox. 150g), 2 tortillas de maíz medianas, 1 taza de frijoles negros cocidos (aprox. 150g), 1/2 taza de jitomate picado, 1/4 taza de cebolla picada, 1 cucharada de aceite de aguacate (15ml).</p></div>
+            <div class="glass p-4 rounded-xl border border-gray-800 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-apple-alt"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">SNACK AM</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Yogurt Griego con Plátano y Avena. Ingredientes con medidas: 1 taza de yogurt griego natural sin azúcar (200g), 1 plátano mediano, 1/2 taza de avena cocida (aprox. 75g).</p></div>
+            <div class="glass p-4 rounded-xl border border-gold/30 bg-gold/5 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-utensils"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">COMIDA</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Bistec Encebollado con Arroz y Ensalada. Ingredientes con medidas: 150g de carne de res magra (ej. bistec de sirloin), 1.5 tazas de arroz integral cocido (aprox. 225g), 1.5 tazas de ensalada de lechuga, pepino y jitomate, 1.5 cucharadas de aceite de oliva (22.5ml) para cocinar y aderezar.</p></div>
+            <div class="glass p-4 rounded-xl border border-gray-800 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-coffee"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">SNACK PM</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Tostadas de Atún con Aguacate. Ingredientes con medidas: 1 lata de atún en agua (escurrido, 100g), 3 tostadas horneadas, 1/2 aguacate mediano (aprox. 75g), 1/2 taza de pepino y jitomate picado.</p></div>
+            <div class="glass p-4 rounded-xl border border-gray-800 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-moon"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">CENA</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Pollo a la Plancha con Camote y Ejotes. Ingredientes con medidas: 120g de pechuga de pollo a la plancha, 1 camote mediano asado (aprox. 180g), 1 taza de ejotes al vapor, 1 cucharadita de aceite de oliva (5ml).</p></div>
         </div>
 
         <!-- VARIACIÓN 2 -->
@@ -678,11 +684,11 @@
                     <span class="text-[10px] text-blue-400">Martes, Jueves, Sábado</span>
                 </div>
             </div>
-            <div class="glass p-4 rounded-xl border border-gray-800 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-sun"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">DESAYUNO</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Huevos a la mexicana con frijoles y fruta. Ingredientes: 4 claras de huevo + 1 yema (aprox. 140g) revueltas con 1/2 taza de jitomate, cebolla y chile serrano picados, cocinado con 1 cucharada de aceite vegetal (15ml). Acompañar con 2 tortillas de maíz (aprox. 60g), 1/2 taza de frijoles de la olla (aprox. 75g) y 1 taza de sandía picada (aprox. 160g).</p></div>
-            <div class="glass p-4 rounded-xl border border-gray-800 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-apple-alt"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">SNACK AM</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Queso panela con jícama, pepino y uvas. Ingredientes: 150g de queso panela en cubos. Acompañar con 1.5 tazas de jícama y pepino picados (aprox. 200g) y 1 taza de uvas (aprox. 150g).</p></div>
-            <div class="glass p-4 rounded-xl border border-gold/30 bg-gold/5 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-utensils"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">COMIDA</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Pescado a la Veracruzana con arroz y frijoles. Ingredientes: 200g de filete de tilapia cocinado a la Veracruzana (con salsa de jitomate, cebolla, aceitunas y alcaparras), utilizando 1 cucharada de aceite de oliva (15ml). Acompañar con 1.5 tazas de arroz blanco cocido (aprox. 225g) y 1/2 taza de frijoles de la olla (aprox. 75g).</p></div>
-            <div class="glass p-4 rounded-xl border border-gray-800 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-coffee"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">SNACK PM</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Atún con tostadas, pico de gallo y un plátano. Ingredientes: 1 lata de atún en agua (escurrido, aprox. 100g) servido sobre 2 tostadas horneadas de maíz (aprox. 30g). Acompañar con 1 taza de pico de gallo (jitomate, cebolla, cilantro, chile) (aprox. 150g), 1 plátano mediano (aprox. 120g) y 1/4 de aguacate mediano (aprox. 40g).</p></div>
-            <div class="glass p-4 rounded-xl border border-gray-800 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-moon"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">CENA</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Tinga de pollo con verduras y frijoles. Ingredientes: 120g de pechuga de pollo deshebrada en tinga (salsa de jitomate y chipotle). Acompañar con 1 taza de verduras cocidas (zanahoria, chayote) (aprox. 150g), 1/3 taza de frijoles de la olla (aprox. 50g) y 1/4 de aguacate mediano (aprox. 40g), cocinado con 1 cucharadita de aceite vegetal (5ml).</p></div>
+            <div class="glass p-4 rounded-xl border border-gray-800 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-sun"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">DESAYUNO</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Burrito de Carne de Cerdo con Frijoles y Verduras. Ingredientes con medidas: 100g de lomo de cerdo magro picado o deshebrado, 2 claras de huevo + 1 yema (aprox. 100g), 1 tortilla de harina grande (aprox. 60g), 1 taza de frijoles refritos ligeros (aprox. 150g), 1/2 taza de pimiento rojo y cebolla salteados, 1 cucharada de aceite de aguacate (15ml).</p></div>
+            <div class="glass p-4 rounded-xl border border-gray-800 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-apple-alt"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">SNACK AM</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Licuado de Avena con Leche, Frutos Rojos y Queso Cottage. Ingredientes con medidas: 1.5 tazas de leche descremada (360ml), 1/2 taza de avena cruda (aprox. 45g), 1/2 taza de frutos rojos (aprox. 75g), 1/2 taza de queso cottage bajo en grasa (aprox. 100g), 1 cucharada de semillas de chía (10g).</p></div>
+            <div class="glass p-4 rounded-xl border border-gold/30 bg-gold/5 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-utensils"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">COMIDA</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Tilapia Empapelada con Verduras y Papas. Ingredientes con medidas: 150g de filete de tilapia, 2 papas medianas cocidas (aprox. 300g), 1.5 tazas de nopales cocidos con jitomate y cebolla, 1.5 cucharadas de aceite de oliva (22.5ml).</p></div>
+            <div class="glass p-4 rounded-xl border border-gray-800 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-coffee"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">SNACK PM</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Pan Integral con Queso Panela, Aguacate y Manzana. Ingredientes con medidas: 100g de queso panela, 2 rebanadas de pan integral (aprox. 60g), 1/4 de aguacate mediano, rodajas de jitomate, 1 manzana pequeña.</p></div>
+            <div class="glass p-4 rounded-xl border border-gray-800 relative group"><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-gold text-xs"><i class="fas fa-moon"></i></div><h3 class="font-heading text-sm text-gray-200 tracking-wide">CENA</h3></div><p class="text-xs text-gray-400 leading-relaxed pl-11">Sopa de Lentejas con Huevo Duro y Verduras. Ingredientes con medidas: 1.5 tazas de lentejas cocidas (aprox. 300g), 2 huevos duros (120g), 1 taza de verduras picadas (zanahoria, calabacita, apio), 1 cucharadita de aceite de oliva (5ml).</p></div>
         </div>
 
         <!-- RETO DE ELIMINACIÓN PAULATINA -->
@@ -957,7 +963,7 @@
                         <p class="font-bold text-white uppercase text-[10px]">Proteínas</p>
                     </div>
                     <div class="pl-8">
-                        <p class="text-xs text-gray-300 leading-relaxed">Huevos (claras y enteros), Pechuga de pollo, Frijoles (secos o de la olla), Queso panela, Queso cottage bajo en grasa, Atún en agua, Filete de tilapia.</p>
+                        <p class="text-xs text-gray-300 leading-relaxed">Pechuga de pollo, Huevos, Yogurt griego natural sin azúcar, Carne de res magra (ej. bistec de sirloin), Atún en agua, Lomo de cerdo magro, Leche descremada, Queso cottage bajo en grasa, Filete de tilapia, Queso panela, Lentejas.</p>
                     </div>
                 </div>
 
@@ -969,7 +975,7 @@
                         <p class="font-bold text-white uppercase text-[10px]">Carbohidratos</p>
                     </div>
                     <div class="pl-8">
-                        <p class="text-xs text-gray-300 leading-relaxed">Tortillas de maíz, Arroz blanco, Plátano, Avena, Jícama, Papaya, Sandía, Uvas.</p>
+                        <p class="text-xs text-gray-300 leading-relaxed">Tortillas de maíz, Frijoles negros, Plátano, Avena, Arroz integral, Tostadas horneadas, Camote, Tortillas de harina, Papas, Pan integral, Manzana.</p>
                     </div>
                 </div>
 
@@ -981,7 +987,7 @@
                         <p class="font-bold text-white uppercase text-[10px]">Verduras y Frutas</p>
                     </div>
                     <div class="pl-8">
-                        <p class="text-xs text-gray-300 leading-relaxed">Jitomate, Cebolla, Chile serrano, Chile chipotle (en adobo), Aceite vegetal, Aceite de oliva, Aguacate, Pepino, Ejotes, Zanahoria, Chayote, Cilantro, Nopales, Limón, Aceitunas (para salsa Veracruzana), Alcaparras (para salsa Veracruzana).</p>
+                        <p class="text-xs text-gray-300 leading-relaxed">Jitomate, Cebolla, Lechuga, Pepino, Brócoli, Ejotes, Pimiento rojo, Calabacita, Zanahoria, Apio, Nopales, Aguacate, Limones, Frutos rojos (fresas, moras, frambuesas), Semillas de chía.</p>
                     </div>
                 </div>
             </div>
@@ -991,6 +997,9 @@
     </div>
 
     <script>
+        // ========================================
+        // CORRECCIÓN PRINCIPAL: Variables correctas
+        // ========================================
         const CLIENT_PHONE = "7751982923"; 
         const MASTER_KEY = "INFIT2026PRO"; 
         const userName = "Dulce Evelin Tienda";
@@ -1045,28 +1054,36 @@
             }
         };
 
+        // ========================================
+        // CORRECCIÓN: Función checkAccess corregida
+        // ========================================
         async function checkAccess() {
             const inputRaw = document.getElementById('pass-input').value.trim();
-            const inputPhone = inputRaw.replace(/\D/g, ''); 
+            
+            // CORRECCIÓN: Regex sin escape doble
+            const inputPhone = inputRaw.replace(/\D/g, '');
             const inputMaster = inputRaw.toUpperCase();
 
             document.getElementById('error-msg').classList.add('hidden');
             
+            // Admin puede acceder con la clave maestra
             if (inputMaster === MASTER_KEY) {
                 showWelcomeScreen(true); 
                 return;
             }
 
+            // Usuario accede con su número de teléfono
             if (inputPhone === CLIENT_PHONE) {
                 verifyDeviceLock();
             } else {
-                showError("Número incorrecto.");
+                showError("Número incorrecto. Verifica tu número de teléfono.");
             }
         }
 
         function verifyDeviceLock() {
             const btnForm = document.getElementById('login-form');
             const loader = document.getElementById('login-loader');
+            
             btnForm.style.display = 'none';
             loader.style.display = 'flex';
 
@@ -1079,24 +1096,33 @@
                 localStorage.setItem('infit_device_id', currentDeviceId);
             }
 
-            if(!db) { finishLogin(); return; }
+            if(!db) { 
+                finishLogin(); 
+                return; 
+            }
 
             const deviceRef = db.ref('users/' + userId + '/deviceId');
             deviceRef.once('value')
                 .then((snapshot) => {
                     const savedDevice = snapshot.val();
                     if (!savedDevice) {
+                        // Primer acceso: registrar dispositivo
                         deviceRef.set(currentDeviceId);
                         finishLogin();
                     } else if (savedDevice === currentDeviceId) {
+                        // Mismo dispositivo: permitir acceso
                         finishLogin();
                     } else {
+                        // Dispositivo diferente: bloquear
                         loader.style.display = 'none';
                         btnForm.style.display = 'block';
-                        showError("Plan vinculado a otro celular.");
+                        showError("Este plan ya está vinculado a otro dispositivo. No puedes compartirlo.");
                     }
                 })
-                .catch(err => { finishLogin(); });
+                .catch(err => { 
+                    console.error("Firebase error:", err);
+                    finishLogin(); 
+                });
         }
 
         function finishLogin() {
@@ -1105,9 +1131,10 @@
         }
 
         function showWelcomeScreen(isAdmin) {
-            document.getElementById('lock-screen').style.opacity = '0';
+            const lockScreen = document.getElementById('lock-screen');
+            lockScreen.style.opacity = '0';
             setTimeout(() => {
-                document.getElementById('lock-screen').style.display = 'none';
+                lockScreen.style.display = 'none';
                 document.getElementById('welcome-screen').style.display = 'flex';
             }, 500);
         }
